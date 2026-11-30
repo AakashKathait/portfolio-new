@@ -1,25 +1,29 @@
 "use client";
-import Hero from "../components/Hero";
-import ProjectsSection from "../components/ProjectsSection";
-import AboutSection from "../components/AboutSection";
+import { MotionConfig } from "framer-motion";
 import Header from "../components/Header";
-import ContactSection from "../components/ContactSection";
+import { IntroTile, PhotoTile } from "../components/Hero";
+import { AboutTile, StackTile } from "../components/AboutSection";
+import { ProjectsHeading, FeaturedProjectTile, ProjectTiles } from "../components/ProjectsSection";
+import { ContactTile, LinksTile } from "../components/ContactSection";
 
 export default function Home() {
   return (
-    <div className="min-h-screen flex flex-col items-center font-sans">
+    <MotionConfig reducedMotion="user">
       <Header />
-      <main className="w-full max-w-3xl flex-1 flex flex-col items-center px-4 py-16 gap-16 pt-32 pb-20">
-        <section id="hero" className="w-full">
-          <Hero />
-        </section>
-        <AboutSection />
-        <ProjectsSection />
-        <ContactSection />
+      <main className="mx-auto flex max-w-[1200px] flex-wrap gap-4 px-4 pt-2 pb-6 sm:px-6">
+        <IntroTile />
+        <PhotoTile />
+        <AboutTile />
+        <StackTile />
+        <ProjectsHeading />
+        <FeaturedProjectTile />
+        <ProjectTiles />
+        <ContactTile />
+        <LinksTile />
       </main>
-      <footer className="w-full py-6 flex justify-center text-xs text-[var(--color-text)] border-t border-[var(--color-surface)]">
+      <footer className="mx-auto max-w-[1200px] px-6 pt-2 pb-10 text-[13px] text-ink-3">
         © {new Date().getFullYear()} Aakash Kathait
       </footer>
-    </div>
+    </MotionConfig>
   );
 }
