@@ -8,6 +8,7 @@ const projects = [
     title: "Vault — Beat Store",
     description: "A full-stack store where a music producer sells beats: license tiers and exclusive buy-out offers, Razorpay checkout, instant downloads with auto-generated license PDFs, a persistent audio player, and a “Studio” dashboard to manage beats, orders and coupons.",
     tech: ["Next.js", "TypeScript", "Tailwind CSS", "FastAPI", "PostgreSQL", "Razorpay"],
+    demo: "https://citeop-vault.vercel.app",
     image: "/beatstore.png",
     alt: "Screenshot of the Vault beat store home page",
   },
