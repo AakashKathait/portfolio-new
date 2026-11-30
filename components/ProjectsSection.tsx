@@ -5,6 +5,13 @@ import { motion } from "framer-motion";
 
 const projects = [
   {
+    title: "Vault — Beat Store",
+    description: "A full-stack store where a music producer sells beats: license tiers and exclusive buy-out offers, Razorpay checkout, instant downloads with auto-generated license PDFs, a persistent audio player, and a “Studio” dashboard to manage beats, orders and coupons.",
+    tech: ["Next.js", "TypeScript", "Tailwind CSS", "FastAPI", "PostgreSQL", "Razorpay"],
+    image: "/beatstore.png",
+    alt: "Screenshot of the Vault beat store home page",
+  },
+  {
     title: "Royal Seoul House",
     description: "A modern restaurant website for Royal Seoul House, featuring menu, reservations, and more. Deployed live.",
     tech: ["React.js", "Next.js", "Tailwind CSS"],
