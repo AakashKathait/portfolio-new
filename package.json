@@ -4,11 +4,12 @@
   "private": true,
   "scripts": {
     "dev": "next dev --turbopack",
-    "build": "next build",
+    "build": "node scripts/publish-android.mjs && next build",
     "start": "next start",
     "lint": "next lint"
   },
   "dependencies": {
+    "@vercel/blob": "3.0.1",
     "framer-motion": "^12.23.6",
     "next": "15.4.11",
     "next-themes": "^0.4.6",

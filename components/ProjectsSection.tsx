@@ -108,7 +108,7 @@ export const ProjectTiles = () => (
         <p>Follow a sample food order through the customer, kitchen and driver views of a fictional restaurant.</p>
       </div>
       <Link href="/katorirun" className="rounded-full bg-[#322119] px-6 py-4 text-sm font-semibold text-white">
-        Try the walkthrough
+        Walkthrough & Android app
       </Link>
     </article>
   </section>

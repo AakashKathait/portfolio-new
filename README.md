@@ -34,3 +34,13 @@ You can check out [the Next.js GitHub repository](https://github.com/vercel/next
 The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
 
 Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
+
+## KatoriRun Android downloads
+
+Use the EAS `showcase` profile. Verify the application ID, signing certificate, version, and offline guest mode before a release. Set three server-side production variables on the portfolio project.
+
+- `KATORIRUN_APK_URL` is the Expo EAS artifact URL.
+- `KATORIRUN_APK_SHA256` is the verified file's lowercase SHA-256 digest.
+- `KATORIRUN_APK_VERSION` is its numeric version, e.g. `1.1.0`.
+
+Attach the public releases Blob store to the project. The production build verifies the bytes before uploading to a versioned path. Future builds reuse that object after the Expo URL expires. To remove the download from the page, unset the source variable and redeploy. Local and preview builds show the walkthrough only.
