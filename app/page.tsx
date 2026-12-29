@@ -3,7 +3,7 @@ import { MotionConfig } from "framer-motion";
 import Header from "../components/Header";
 import { IntroTile, PhotoTile } from "../components/Hero";
 import { AboutTile, StackTile } from "../components/AboutSection";
-import { ProjectsHeading, FeaturedProjectTile, ProjectTiles } from "../components/ProjectsSection";
+import { ProjectsHeading, FeaturedProjectTile, ProjectTiles, ClientTiles } from "../components/ProjectsSection";
 import { ContactTile, LinksTile } from "../components/ContactSection";
 
 export default function Home() {
@@ -18,6 +18,7 @@ export default function Home() {
         <ProjectsHeading />
         <FeaturedProjectTile />
         <ProjectTiles />
+        <ClientTiles />
         <ContactTile />
         <LinksTile />
       </main>

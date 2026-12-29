@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 440" width="720" height="440">
+  <defs>
+    <linearGradient id="sky" x2="0" y2="1">
+      <stop stop-color="#2339bb"/><stop offset=".54" stop-color="#849bff"/><stop offset="1" stop-color="#f9c3c2"/>
+    </linearGradient>
+    <linearGradient id="sun" x2="0" y2="1">
+      <stop stop-color="#fff4bb"/><stop offset="1" stop-color="#ff865b"/>
+    </linearGradient>
+    <pattern id="ticks" width="24" height="12" patternUnits="userSpaceOnUse">
+      <path d="M1 0v10m6-10v4m6-4v4m6-4v4" stroke="#a0b7ff"/>
+    </pattern>
+    <path id="ridge" d="M0 243l76-63 18 4 42-29 28 26 51-51 35 34 17-7 58 42 38-14 37 20 78-76 26 18 29-29 27 32 19-5 40 42 54-39 47 24V440H0Z"/>
+  </defs>
+  <path fill="url(#sky)" d="M0 0h720v440H0z"/>
+  <circle cx="466" cy="162" r="103" fill="url(#sun)"/>
+  <use href="#ridge" fill="#4c5bd0"/>
+  <path fill="#3039a7" d="M0 147l51 26 39 31 38-14 31 16 24-3 49 30 60-17 86 33 49-18 91-12 58-31 25 5 77-61 42-11v319H0Z"/>
+  <path fill="#10184b" d="M0 206l78 40 24-8 55 41 79 3 67 26 98-17 48-30 67 5 66-38 40 6 98-51v257H0Z"/>
+  <text x="355" y="264" text-anchor="middle" font-size="136" font-weight="bold" font-family="Georgia,serif" letter-spacing="-7" fill="#fffdf6">Raas</text>
+  <g fill="none" stroke="#fff" stroke-width="3">
+    <path d="M72 95V58h37m502 0h37v37M72 272v37h37m502 0h37v-37"/>
+  </g>
+  <path fill="url(#ticks)" d="M0 348h720v12H0z"/>
+  <g fill="#647bea">
+    <rect y="369" width="135" height="19" rx="4"/><rect x="139" y="369" width="215" height="19" rx="4"/>
+    <rect x="358" y="369" width="104" height="19" rx="4" fill="#ffbc7c"/><rect x="466" y="369" width="254" height="19" rx="4"/>
+  </g>
+  <path fill="#9dacf9" d="M0 411l26-3 6-6 5 5 22-3 7-8 8 13 9-7 22 6 10-2 15 3 24-12 8 6 21 5 14-4 24 4 8-12 7 10 24-3 14 4 13-11 10 10 36 2 18-3 9-7 11 6 24-2 14 4 23-8 26 9 19-9 8 6 29-5 18 6 31-1 21-6 18 8 13-7 21 6 15-4 22 4 9-7 9 9 28-3 48 4v5H0Z"/>
+  <path fill="#fff" d="M379 339h18l-8 12v89h-2v-89Z"/>
+</svg>

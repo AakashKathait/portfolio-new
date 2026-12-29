@@ -14,8 +14,8 @@ const interTight = Inter_Tight({
 });
 
 export const metadata: Metadata = {
-  title: "Aakash Kathait",
-  description: "Full Stack Web Developer",
+  title: "Aakash Kathait | Full-Stack Developer",
+  description: "Full-stack developer in Mohali, India. Explore Raas, my Windows video editor in development, client websites and developer tools built with TypeScript and Python.",
 };
 
 export default function RootLayout({

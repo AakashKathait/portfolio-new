@@ -28,12 +28,12 @@ const Header = () => {
         <a href="#home" className="font-display text-lg font-extrabold tracking-tight text-ink">
           Aakash Kathait
         </a>
-        <nav className="flex items-center gap-1 text-sm font-semibold">
+        <nav className="flex items-center gap-0 text-xs font-semibold sm:gap-1 sm:text-sm">
           {navLinks.map((link) => (
             <a
               key={link.href}
               href={link.href}
-              className={`rounded-xl px-3 py-3 transition-colors sm:px-3.5 ${
+              className={`rounded-xl px-2 py-3 transition-colors sm:px-3.5 ${
                 link.href === "#contact"
                   ? "bg-inverse text-inverse-ink hover:bg-accent hover:text-on-accent"
                   : "text-ink hover:bg-tile"
