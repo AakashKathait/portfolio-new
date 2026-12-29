@@ -1,3 +1,4 @@
+import Link from "next/link";
 import Image from "next/image";
 import ExternalArrow from "./ExternalArrow";
 import Tile from "./Tile";
@@ -6,6 +7,8 @@ const projects = [
   {
     title: "Task Manager",
     repo: "todo-app-mcp",
+    demo: "https://todo-app-mcp-pink.vercel.app/demo",
+    action: "Try guest board",
     tech: "Next.js · FastAPI · PostgreSQL",
     description: "Plan work on a Kanban board or ask Claude to update a task. The board and 17 MCP tools share the same permissions and flag conflicting edits.",
   },
@@ -18,6 +21,8 @@ const projects = [
   {
     title: "CSV Reports",
     repo: "csv-reports",
+    demo: "https://csv-reports.vercel.app/",
+    action: "Build a chart",
     tech: "TypeScript · pandas · Plotly",
     description: "Turn a CSV into one of nine chart types. Inspect the Python behind each transformation and export the chart with its code as a PDF.",
   },
@@ -87,10 +92,25 @@ export const ProjectTiles = () => (
           <h4 className="font-display text-2xl font-bold tracking-tight">{project.title}</h4>
           <p className="text-sm font-semibold text-ink-3">{project.tech}</p>
           <p className="mb-auto text-[15px] leading-relaxed text-ink-2">{project.description}</p>
-          <RepositoryLink repo={project.repo} title={project.title} />
+          <div className="flex flex-wrap gap-x-5">
+            {project.demo && <a href={project.demo} className={linkStyle} target="_blank" rel="noopener noreferrer">
+              {project.action} <ExternalArrow />
+            </a>}
+            <RepositoryLink repo={project.repo} title={project.title} />
+          </div>
         </Tile>
       ))}
     </div>
+    <article className="mt-5 flex flex-wrap items-center justify-between gap-5 rounded-[28px] bg-[#fcf0de] p-7 text-[#322119] sm:p-9">
+      <div className="max-w-2xl">
+        <p className="text-xs font-bold uppercase tracking-widest text-[#a1380c]">Mobile project · React Native</p>
+        <h3 className="my-2 font-display text-3xl font-bold">KatoriRun</h3>
+        <p>Follow a sample food order through the customer, kitchen and driver views of a fictional restaurant.</p>
+      </div>
+      <Link href="/katorirun" className="rounded-full bg-[#322119] px-6 py-4 text-sm font-semibold text-white">
+        Try the walkthrough
+      </Link>
+    </article>
   </section>
 );
 
