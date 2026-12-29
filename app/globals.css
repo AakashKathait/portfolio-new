@@ -97,3 +97,7 @@ body {
   .pulse-dot::after, .spin-slow { animation: none; }
   .tile-hover, .tile-hover * { transition: none !important; }
 }
+
+html:has(dialog[open]) {
+  overflow: hidden;
+}

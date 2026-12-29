@@ -4,6 +4,7 @@ import type { Metadata } from "next";
 import Link from "next/link";
 import Image from "next/image";
 import Walkthrough from "./Walkthrough";
+import KatoriScreens from "@/components/KatoriScreens";
 
 export const metadata: Metadata = {
   icons: { icon: "/katorirun-icon.png" },
@@ -76,6 +77,10 @@ export default function KatoriRun() {
           </div>
           {apk ? <a href={apk.url} className="rounded-full bg-[#ffbf76] px-5 py-4 text-center font-bold text-[#322119]">Download Android APK</a>
             : <a href="#walkthrough" className="rounded-full bg-[#ffbf76] px-5 py-4 text-center font-bold text-[#322119]">Try the walkthrough</a>}
+        </section>
+        <section aria-labelledby="app-screens" className="mt-12 border-b border-[#322119]/15 pb-8">
+          <h2 id="app-screens" className="mb-4 font-display text-3xl font-bold tracking-tight">Inside KatoriRun</h2>
+          <KatoriScreens />
         </section>
         <footer className="py-9 text-sm">A project by <Link href="/" className="font-semibold underline">Aakash Kathait</Link></footer>
       </div>
