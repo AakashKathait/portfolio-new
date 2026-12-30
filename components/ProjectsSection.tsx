@@ -9,7 +9,7 @@ const projects = [
   {
     title: "Task Manager",
     repo: "todo-app-mcp",
-    demo: "https://todo-app-mcp-pink.vercel.app/demo",
+    demo: "https://task-manager-aakash.vercel.app/demo",
     action: "Try guest board",
     image: "/projects/task-manager.png",
     alt: "Four Kanban columns with a pricing page task selected under In progress.",
@@ -20,7 +20,7 @@ const projects = [
   {
     title: "CSV Reports",
     repo: "csv-reports",
-    demo: "https://csv-reports.vercel.app/",
+    demo: "https://csv-reports-aakash.vercel.app/",
     action: "Build a chart",
     image: "/projects/csv-reports.png",
     alt: "CSV Reports comparing monthly coffee and tea revenue in a grouped bar chart.",
